@@ -1,0 +1,11 @@
+C:\Users\Juan Carlos Rojas\Documents\NetBeansProjects\Parcial2-Reportes\src\main\java\co\edu\udistrital\parcial2\reportes\config\ConfiguracionSistema.java
+C:\Users\Juan Carlos Rojas\Documents\NetBeansProjects\Parcial2-Reportes\src\main\java\co\edu\udistrital\parcial2\reportes\decorator\EncabezadoDecorador.java
+C:\Users\Juan Carlos Rojas\Documents\NetBeansProjects\Parcial2-Reportes\src\main\java\co\edu\udistrital\parcial2\reportes\decorator\MarcaAguaDecorador.java
+C:\Users\Juan Carlos Rojas\Documents\NetBeansProjects\Parcial2-Reportes\src\main\java\co\edu\udistrital\parcial2\reportes\decorator\PieConFechaDecorador.java
+C:\Users\Juan Carlos Rojas\Documents\NetBeansProjects\Parcial2-Reportes\src\main\java\co\edu\udistrital\parcial2\reportes\decorator\ReporteDecorador.java
+C:\Users\Juan Carlos Rojas\Documents\NetBeansProjects\Parcial2-Reportes\src\main\java\co\edu\udistrital\parcial2\reportes\factory\ReporteExcel.java
+C:\Users\Juan Carlos Rojas\Documents\NetBeansProjects\Parcial2-Reportes\src\main\java\co\edu\udistrital\parcial2\reportes\factory\ReporteFactory.java
+C:\Users\Juan Carlos Rojas\Documents\NetBeansProjects\Parcial2-Reportes\src\main\java\co\edu\udistrital\parcial2\reportes\factory\ReporteHTML.java
+C:\Users\Juan Carlos Rojas\Documents\NetBeansProjects\Parcial2-Reportes\src\main\java\co\edu\udistrital\parcial2\reportes\factory\ReportePDF.java
+C:\Users\Juan Carlos Rojas\Documents\NetBeansProjects\Parcial2-Reportes\src\main\java\co\edu\udistrital\parcial2\reportes\main\SistemaReportes.java
+C:\Users\Juan Carlos Rojas\Documents\NetBeansProjects\Parcial2-Reportes\src\main\java\co\edu\udistrital\parcial2\reportes\modelo\Reporte.java

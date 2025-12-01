@@ -1,0 +1,11 @@
+co\edu\udistrital\parcial2\reportes\factory\ReporteExcel.class
+co\edu\udistrital\parcial2\reportes\factory\ReporteHTML.class
+co\edu\udistrital\parcial2\reportes\decorator\PieConFechaDecorador.class
+co\edu\udistrital\parcial2\reportes\main\SistemaReportes.class
+co\edu\udistrital\parcial2\reportes\decorator\ReporteDecorador.class
+co\edu\udistrital\parcial2\reportes\factory\ReporteFactory.class
+co\edu\udistrital\parcial2\reportes\decorator\MarcaAguaDecorador.class
+co\edu\udistrital\parcial2\reportes\config\ConfiguracionSistema.class
+co\edu\udistrital\parcial2\reportes\decorator\EncabezadoDecorador.class
+co\edu\udistrital\parcial2\reportes\modelo\Reporte.class
+co\edu\udistrital\parcial2\reportes\factory\ReportePDF.class
